@@ -1,0 +1,15 @@
+{
+  "name": "sk8",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "description": "sk8: serves the game and links players in the same room"
+}
